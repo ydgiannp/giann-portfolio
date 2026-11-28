@@ -62,7 +62,13 @@
       "outcome": "One dashboard runs 3 branches and 42 motorcycles: orders, availability, and a booking calendar, with every oil change, tyre, and battery logged. Since launch in August 2025 it has handled 1,300+ bookings, and monthly bookings have more than doubled this year. Customers book online at rentalnow.id.",
       "technologies": ["Nuxt.js", "Vue.js", "TypeScript", "Tailwind CSS", "Firebase", "Prisma", "Netlify"],
       "demo": "https://rentalnow.id",
-      "featured": true
+      "featured": true,
+      "testimonial": {
+        "quote": "Thank you, Mas Giann, for building the RentalNow website and database management system, taking it from a rough idea all the way to reality over many months. We are very satisfied with the result. It has been a huge help with recording orders, order reminders, and even unit maintenance schedules. The result is excellent and fits exactly the customizations we needed. Wishing Mas Giann continued success in the future.",
+        "author": "Owner",
+        "role": "Rentalnow.id",
+        "excerpt": "It has been a huge help with recording orders, order reminders, and even unit maintenance schedules."
+      }
     },
     {
       "id": 2,
